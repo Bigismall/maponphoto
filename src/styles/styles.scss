@@ -84,7 +84,6 @@ dialog {
     display: flex;
     align-items: center;
     justify-content: center;
-   
 
     &:hover {
       @extend %button-hover;
@@ -93,9 +92,6 @@ dialog {
     &:focus-visible {
       outline: 2px solid vars.$white;
       outline-offset: 2px;
-    }
-    span {
-      text-box: trim-both cap alphabetic
     }
   }
 }
