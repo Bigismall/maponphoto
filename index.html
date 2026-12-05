@@ -19,7 +19,7 @@ Your photo does not have a GPS position? No problem, you can set it manually!  E
 <body>
   <main class="container">
     <canvas class="canvas" height="1200" id="js-main-canvas" width="1600"></canvas>
-    <dialog open closedby="any">
+    <dialog open closedby="any" aria-label="About Map on photo">
       <p>
         Add a map thumbnail to any photo. Use the <abbr title="Global Positioning System">GPS</abbr> position stored in
         the photo (<abbr title="Exchangeable Image File Format">EXIF</abbr> data) to apply a thumbnail map image to
@@ -27,6 +27,9 @@ Your photo does not have a GPS position? No problem, you can set it manually!  E
       <p>Your photo does not have a GPS position? No problem, you can set it manually! Everything is happen directly in
         browser and <strong>no data is stored</strong> on page.
       </p>
+      <form method="dialog">
+        <button type="submit" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+      </form>
     </dialog>
     <aside class="browser">
       <input accept="image/*" class="browser__input" id="js-browser-input" name="photo-source" type="file" multiple />

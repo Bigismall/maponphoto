@@ -63,8 +63,40 @@ dialog {
   box-shadow: 0 0 2.5rem 0 vars.$half-white;
   padding: 2rem;
 
-  p:not(:last-child) {
-    margin: 0 0 1lh 0;
+  p:first-of-type {
+    padding-right: 2rem;
+  }
+
+  p + p {
+    margin-top: 1lh;
+  }
+
+  button {
+    @extend %button;
+
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    padding: 0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+
+    &:hover {
+      @extend %button-hover;
+    }
+
+    &:focus-visible {
+      outline: 2px solid vars.$white;
+      outline-offset: 2px;
+    }
+    span {
+      text-box: trim-both cap alphabetic
+    }
   }
 }
 
