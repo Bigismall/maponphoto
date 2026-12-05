@@ -6,7 +6,9 @@
   background-image: vars.$button-bg;
   border-radius: 0.5rem;
   border-width: 0;
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1), 0 3px 6px rgba(0, 0, 0, 0.05);
+  box-shadow:
+    0 10px 20px rgba(0, 0, 0, 0.1),
+    0 3px 6px rgba(0, 0, 0, 0.05);
   box-sizing: border-box;
   color: #fff;
   cursor: pointer;
@@ -30,6 +32,7 @@
   user-select: none;
   -webkit-user-select: none;
   touch-action: manipulation;
+  text-box: trim-both cap alphabetic;
 }
 
 %button-hover {
