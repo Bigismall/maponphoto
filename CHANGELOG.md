@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.0](https://github.com/Bigismall/maponphoto/compare/v1.9.1...v2.0.0) (2026-12-27)
+
+
+### ⚠ BREAKING CHANGES
+
+* Add knip, update skills, bump version ([#170](https://github.com/Bigismall/maponphoto/issues/170))
+
+### Features
+
+* Add knip, update skills, bump version ([#170](https://github.com/Bigismall/maponphoto/issues/170)) ([264102e](https://github.com/Bigismall/maponphoto/commit/264102e1c55e7ed768a2853d1ed01a9a0a2c097d))
+
 ## [1.9.1](https://github.com/Bigismall/maponphoto/compare/v1.9.0...v1.9.1) (2026-12-05)
 
 
