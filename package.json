@@ -1,7 +1,7 @@
 {
   "name": "map-on-photo",
   "private": true,
-  "version": "2.0.0",
+  "version": "1.9.1",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,12 +10,15 @@
     "types": "tsc --noEmit",
     "format": "biome format --write ./src",
     "lint": "biome check ./src",
-    "check": "biome check --write ./src"
+    "check": "biome check --write ./src",
+    "knip": "knip"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.12",
     "@pbr1111/vite-plugin-biome": "^1.1.3",
     "@types/leaflet": "^1.9.23",
+    "@types/node": "^26.6.12",
+    "knip": "^6.59.0",
     "typescript": "^7.1.2",
     "vite": "^8.4.6"
   },
