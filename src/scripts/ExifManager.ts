@@ -15,7 +15,7 @@ export default class ExifManager extends ObserverPublisher(Publisher) {
       log("We can now deal with Exif data");
 
       exifr
-        .parse(publication.data, [
+        .parse(publication.data as HTMLImageElement, [
           "GPSLatitude",
           "GPSLongitude",
           "GPSImgDirection",

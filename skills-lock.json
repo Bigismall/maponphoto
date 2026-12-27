@@ -1,15 +1,19 @@
 {
-  "version": 1,
   "skills": {
     "typescript-expert": {
-      "source": "sickn33/antigravity-awesome-skills",
-      "sourceType": "github",
-      "computedHash": "136deef983dfdd5f312e6fe0850fc4e87400f3ddce7a8ee9082c426e958e83f0"
+      "commit": "c7653760d6f391bbca379131ddd414360d3a27c9",
+      "computedHash": "8fccc47e668cf498264ea6b74a85b361efd3ff0bd93fa43f9ffe7d78f6de036d",
+      "skillPath": "skills/typescript-expert/SKILL.md",
+      "source": "sickn33/agentic-awesome-skills",
+      "sourceType": "github"
     },
     "vite": {
+      "commit": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+      "computedHash": "db9eea82d8bf6ce0f60a4a1d94a626c718df7d97160b5f1d5b150647e0c401b3",
+      "skillPath": "skills/vite/SKILL.md",
       "source": "antfu/skills",
-      "sourceType": "github",
-      "computedHash": "867ff66238f3152e9c494339ad08dc432dd0df5bcf5cc7a00b61a72b580eb908"
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
