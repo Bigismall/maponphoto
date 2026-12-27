@@ -1,6 +1,6 @@
 import "leaflet/dist/leaflet.css";
 import pkg from "../../package.json";
-import "../styles/styles.scss";
+import "../styles/styles.css";
 import CanvasManager from "./CanvasManager";
 import { warn } from "./console.ts";
 import DownloadManager from "./DownloadManager";
