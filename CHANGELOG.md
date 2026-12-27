@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.9.1](https://github.com/Bigismall/maponphoto/compare/v1.9.0...v1.9.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* Dialog close action ([#165](https://github.com/Bigismall/maponphoto/issues/165)) ([a3b2629](https://github.com/Bigismall/maponphoto/commit/a3b262990a69f0f978fbb58381b0027cbe4cbb54))
+
 ## [1.9.0](https://github.com/Bigismall/maponphoto/compare/v1.8.0...v1.9.0) (2026-07-13)
 
 
